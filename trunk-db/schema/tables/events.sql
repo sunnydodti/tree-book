@@ -1,0 +1,13 @@
+CREATE TABLE events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,    
+    
+    member_id INTEGER NOT NULL,
+    [name] TEXT NOT NULL,
+    [date] TEXT NOT NULL,
+    note TEXT NOT NULL,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    
+    FOREIGN KEY(member_id) REFERENCES member(id)
+)

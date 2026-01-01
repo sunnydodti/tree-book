@@ -1,0 +1,12 @@
+CREATE TABLE details (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,    
+    
+    member_id INTEGER NOT NULL,
+    [key] INTEGER NOT NULL,
+    [value] INTEGER NOT NULL,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY(member_id) REFERENCES member(id)
+)
